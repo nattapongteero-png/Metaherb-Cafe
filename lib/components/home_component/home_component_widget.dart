@@ -142,8 +142,9 @@ class _HomeComponentWidgetState extends State<HomeComponentWidget>
                                   .secondaryBackground,
                               image: DecorationImage(
                                 fit: BoxFit.cover,
+                                alignment: Alignment(0.0, 0.5),
                                 image: Image.asset(
-                                  'assets/images/banner1.png',
+                                  'assets/images/BannerMetaherb.png',
                                 ).image,
                               ),
                               boxShadow: [

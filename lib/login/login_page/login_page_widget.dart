@@ -1,3 +1,4 @@
+import '/components/header_leaves.dart';
 import '/flutter_flow/flutter_flow_animations.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
@@ -34,7 +35,7 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
     _model.textController1 ??= TextEditingController(text: '0946707447');
     _model.textFieldFocusNode1 ??= FocusNode();
 
-    _model.textController2 ??= TextEditingController(text: '123456');
+    _model.textController2 ??= TextEditingController(text: 'ณัฐพงษ์');
     _model.textFieldFocusNode2 ??= FocusNode();
 
     animationsMap.addAll({
@@ -102,6 +103,7 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
             // ── Hero แบรนด์ Metaherb (เขียว gradient) ──
             Container(
               width: double.infinity,
+              clipBehavior: Clip.hardEdge,
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   colors: [
@@ -113,8 +115,11 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                   end: AlignmentDirectional(0.0, 1.0),
                 ),
               ),
-              child: SafeArea(
-                bottom: false,
+              child: Stack(
+                children: [
+                  HeaderLeaves(),
+                  SafeArea(
+                    bottom: false,
                 child: Padding(
                   padding: EdgeInsetsDirectional.fromSTEB(24.0, 24.0, 24.0, 34.0),
                   child: Column(
@@ -188,6 +193,8 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                   ),
                 ),
               ),
+                ],
+              ),
             ),
             // ── การ์ดฟอร์มสีขาวโค้งมุมบน ──
             Expanded(
@@ -225,7 +232,7 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                         padding: EdgeInsetsDirectional.fromSTEB(
                             0.0, 4.0, 0.0, 22.0),
                         child: Text(
-                          'กรอกเบอร์โทรและรหัสผ่านเพื่อเข้าใช้งาน',
+                          'กรอกเบอร์โทรและชื่อผู้ใช้เพื่อเข้าใช้งาน',
                           style: FlutterFlowTheme.of(context)
                               .labelMedium
                               .override(
@@ -321,7 +328,7 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                         obscureText: false,
                         decoration: InputDecoration(
                           isDense: false,
-                          labelText: 'รหัสผ่าน',
+                          labelText: 'ชื่อผู้ใช้',
                           labelStyle: FlutterFlowTheme.of(context)
                               .labelMedium
                               .override(
@@ -332,9 +339,9 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                                 useGoogleFonts: !FlutterFlowTheme.of(context)
                                     .labelMediumIsCustom,
                               ),
-                          hintText: 'รหัสผ่าน',
+                          hintText: 'ชื่อผู้ใช้',
                           prefixIcon: Icon(
-                            Icons.lock_outline_rounded,
+                            Icons.person_outline_rounded,
                             color: FlutterFlowTheme.of(context).secondary,
                             size: 22.0,
                           ),
@@ -380,7 +387,7 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                               useGoogleFonts: !FlutterFlowTheme.of(context)
                                   .bodyLargeIsCustom,
                             ),
-                        keyboardType: const TextInputType.numberWithOptions(decimal: true),
+                        keyboardType: TextInputType.name,
                         cursorColor: FlutterFlowTheme.of(context).primary,
                         validator:
                             _model.textController2Validator.asValidator(context),
@@ -434,83 +441,6 @@ class _LoginPageWidgetState extends State<LoginPageWidget>
                             ),
                             borderRadius: BorderRadius.circular(100.0),
                           ),
-                        ),
-                      ),
-                      Padding(
-                        padding: EdgeInsetsDirectional.fromSTEB(
-                            0.0, 20.0, 0.0, 20.0),
-                        child: Row(
-                          mainAxisSize: MainAxisSize.max,
-                          children: [
-                            Expanded(
-                              child: Divider(
-                                thickness: 1.0,
-                                color: FlutterFlowTheme.of(context).alternate,
-                              ),
-                            ),
-                            Padding(
-                              padding: EdgeInsetsDirectional.fromSTEB(
-                                  12.0, 0.0, 12.0, 0.0),
-                              child: Text(
-                                'หรือ',
-                                style: FlutterFlowTheme.of(context)
-                                    .labelSmall
-                                    .override(
-                                      fontFamily: FlutterFlowTheme.of(context)
-                                          .labelSmallFamily,
-                                      color: FlutterFlowTheme.of(context)
-                                          .secondaryText,
-                                      letterSpacing: 0.0,
-                                      useGoogleFonts: !FlutterFlowTheme.of(
-                                              context)
-                                          .labelSmallIsCustom,
-                                    ),
-                              ),
-                            ),
-                            Expanded(
-                              child: Divider(
-                                thickness: 1.0,
-                                color: FlutterFlowTheme.of(context).alternate,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      FFButtonWidget(
-                        onPressed: () {
-                          print('Button pressed ...');
-                        },
-                        text: 'ลงทะเบียนสมาชิกใหม่',
-                        icon: Icon(
-                          Icons.app_registration_rounded,
-                          size: 22.0,
-                        ),
-                        options: FFButtonOptions(
-                          width: double.infinity,
-                          height: 56.0,
-                          padding: EdgeInsetsDirectional.fromSTEB(
-                              12.0, 15.0, 12.0, 15.0),
-                          iconPadding: EdgeInsetsDirectional.fromSTEB(
-                              0.0, 0.0, 8.0, 0.0),
-                          iconColor: FlutterFlowTheme.of(context).primary,
-                          color: FlutterFlowTheme.of(context).secondaryBackground,
-                          textStyle: FlutterFlowTheme.of(context)
-                              .bodyLarge
-                              .override(
-                                fontFamily: FlutterFlowTheme.of(context)
-                                    .bodyLargeFamily,
-                                color: FlutterFlowTheme.of(context).primary,
-                                letterSpacing: 0.0,
-                                fontWeight: FontWeight.w600,
-                                useGoogleFonts: !FlutterFlowTheme.of(context)
-                                    .bodyLargeIsCustom,
-                              ),
-                          elevation: 0.0,
-                          borderSide: BorderSide(
-                            color: FlutterFlowTheme.of(context).primary,
-                            width: 1.5,
-                          ),
-                          borderRadius: BorderRadius.circular(100.0),
                         ),
                       ),
                       Padding(
