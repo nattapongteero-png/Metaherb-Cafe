@@ -1,0 +1,109 @@
+import '/flutter_flow/flutter_flow_util.dart';
+import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
+import 'package:flutter/material.dart';
+import 'order_confirm_model.dart';
+export 'order_confirm_model.dart';
+
+class OrderConfirmWidget extends StatefulWidget {
+  const OrderConfirmWidget({super.key});
+
+  @override
+  State<OrderConfirmWidget> createState() => _OrderConfirmWidgetState();
+}
+
+class _OrderConfirmWidgetState extends State<OrderConfirmWidget> {
+  late OrderConfirmModel _model;
+
+  @override
+  void setState(VoidCallback callback) {
+    super.setState(callback);
+    _model.onUpdate();
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _model = createModel(context, () => OrderConfirmModel());
+
+    WidgetsBinding.instance.addPostFrameCallback((_) => safeSetState(() {}));
+  }
+
+  @override
+  void dispose() {
+    _model.maybeDispose();
+
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Align(
+      alignment: AlignmentDirectional(0.0, 0.0),
+      child: Padding(
+        padding: EdgeInsetsDirectional.fromSTEB(20.0, 0.0, 20.0, 0.0),
+        child: Container(
+          width: () {
+            if (MediaQuery.sizeOf(context).width < kBreakpointSmall) {
+              return 388.0;
+            } else if (MediaQuery.sizeOf(context).width < kBreakpointMedium) {
+              return 400.0;
+            } else if (MediaQuery.sizeOf(context).width < kBreakpointLarge) {
+              return 400.0;
+            } else {
+              return 400.0;
+            }
+          }(),
+          decoration: BoxDecoration(
+            color: FlutterFlowTheme.of(context).secondaryBackground,
+            borderRadius: BorderRadius.circular(16.0),
+          ),
+          child: Padding(
+            padding: EdgeInsetsDirectional.fromSTEB(24.0, 32.0, 24.0, 32.0),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              mainAxisAlignment: MainAxisAlignment.start,
+              children: [
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(0.0),
+                  child: Image.asset(
+                    'assets/images/correct.png',
+                    width: 116.0,
+                    height: 116.0,
+                    fit: BoxFit.scaleDown,
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 24.0, 0.0, 0.0),
+                  child: Text(
+                    'Order successfull!',
+                    textAlign: TextAlign.center,
+                    style: FlutterFlowTheme.of(context).titleLarge.override(
+                          fontFamily: 'Satoshi',
+                          color: FlutterFlowTheme.of(context).primaryText,
+                          letterSpacing: 0.0,
+                          fontWeight: FontWeight.bold,
+                        ),
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsetsDirectional.fromSTEB(0.0, 8.0, 0.0, 0.0),
+                  child: Text(
+                    'Thank you so much for your order.',
+                    textAlign: TextAlign.center,
+                    style: FlutterFlowTheme.of(context).titleSmall.override(
+                          fontFamily: 'Satoshi',
+                          color: FlutterFlowTheme.of(context).black40,
+                          fontSize: 17.0,
+                          letterSpacing: 0.0,
+                          fontWeight: FontWeight.normal,
+                        ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
