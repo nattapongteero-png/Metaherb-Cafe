@@ -125,12 +125,12 @@ flutter:
     - assets/fonts/
     - assets/images/
     - assets/images/menu/
-    - "assets/images/menu cafe/drink/Coffee/"
-    - "assets/images/menu cafe/drink/Tea/"
-    - "assets/images/menu cafe/drink/Milk/"
-    - "assets/images/menu cafe/drink/Soda/"
-    - "assets/images/menu cafe/dessert/Bakery/"
-    - "assets/images/menu cafe/dessert/Thai Desserts/"
+    - "assets/images/menu_cafe/drink/Coffee/"
+    - "assets/images/menu_cafe/drink/Tea/"
+    - "assets/images/menu_cafe/drink/Milk/"
+    - "assets/images/menu_cafe/drink/Soda/"
+    - "assets/images/menu_cafe/dessert/Bakery/"
+    - "assets/images/menu_cafe/dessert/Thai_Desserts/"
     - assets/videos/
     - assets/audios/
     - assets/rive_animations/
