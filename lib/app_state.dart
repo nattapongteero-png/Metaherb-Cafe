@@ -184,45 +184,127 @@ class FFAppState extends ChangeNotifier {
 
   List<CategformodelStruct> _coffee = [
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"0\",\"image\":\"assets/images/menu/menu_02.jpg\",\"name\":\"กาแฟลาเต้เย็น\",\"price\":\"55\",\"description\":\"เอสเพรสโซกับนมสตีมนุ่มละมุน เย็นชื่นใจ\",\"catetype\":\"กาแฟ\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"0\", \"image\": \"assets/images/menu cafe/drink/Coffee/Black Coffee.png\", \"name\": \"กาแฟดำ\", \"price\": \"45\", \"description\": \"กาแฟดำเข้มข้น หอมกรุ่นแท้ ๆ\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"1\",\"image\":\"assets/images/menu/menu_05.jpg\",\"name\":\"เอสเพรสโซร้อน\",\"price\":\"45\",\"description\":\"ช็อตเข้มข้น หอมกรุ่นแบบดั้งเดิม\",\"catetype\":\"กาแฟ\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"1\", \"image\": \"assets/images/menu cafe/drink/Coffee/Black Honey Lemon.png\", \"name\": \"กาแฟดำน้ำผึ้งมะนาว\", \"price\": \"55\", \"description\": \"กาแฟดำผสมน้ำผึ้งมะนาว เปรี้ยวหวานสดชื่น\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"2\",\"image\":\"assets/images/menu/menu_07.jpg\",\"name\":\"อเมริกาโน่เย็น\",\"price\":\"45\",\"description\":\"กาแฟดำเย็นเข้มข้น หอมกรุ่นสดชื่น\",\"catetype\":\"กาแฟ\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"2\", \"image\": \"assets/images/menu cafe/drink/Coffee/Hot Americano.png\", \"name\": \"อเมริกาโน่ร้อน\", \"price\": \"45\", \"description\": \"กาแฟดำร้อน หอมกรุ่นเข้มข้น\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"3\",\"image\":\"assets/images/menu/menu_06.jpg\",\"name\":\"ชาไทยเย็น\",\"price\":\"45\",\"description\":\"ชาไทยสูตรเข้มข้น หอมหวานมันกลมกล่อม\",\"catetype\":\"ชา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"3\", \"image\": \"assets/images/menu cafe/drink/Coffee/Hot Cappuccino.png\", \"name\": \"คาปูชิโน่ร้อน\", \"price\": \"50\", \"description\": \"เอสเพรสโซกับฟองนมนุ่ม หอมละมุน\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"4\",\"image\":\"assets/images/menu/menu_08.jpg\",\"name\":\"ชานมเย็น\",\"price\":\"45\",\"description\":\"ชานมหอมมัน นุ่มละมุน ดื่มง่าย\",\"catetype\":\"ชา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"4\", \"image\": \"assets/images/menu cafe/drink/Coffee/Hot Espresso.png\", \"name\": \"เอสเพรสโซร้อน\", \"price\": \"45\", \"description\": \"ช็อตเข้มข้น หอมกรุ่นแบบดั้งเดิม\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"5\",\"image\":\"assets/images/menu/menu_14.jpg\",\"name\":\"ชาเขียวมัทฉะ\",\"price\":\"55\",\"description\":\"มัทฉะญี่ปุ่นแท้ เข้มข้นกลมกล่อม\",\"catetype\":\"ชา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"5\", \"image\": \"assets/images/menu cafe/drink/Coffee/Hot Mocha.png\", \"name\": \"มอคค่าร้อน\", \"price\": \"55\", \"description\": \"กาแฟผสมช็อกโกแลต หอมหวานกลมกล่อม\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"6\",\"image\":\"assets/images/menu/menu_13.jpg\",\"name\":\"มัทฉะลาเต้เย็น\",\"price\":\"55\",\"description\":\"มัทฉะเข้มข้นกับนมสด กลมกล่อม\",\"catetype\":\"ชา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"6\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Americano.png\", \"name\": \"อเมริกาโน่เย็น\", \"price\": \"45\", \"description\": \"กาแฟดำเย็นเข้มข้น สดชื่นชื่นใจ\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"7\",\"image\":\"assets/images/menu/menu_20.jpg\",\"name\":\"ชาส้มเย็น\",\"price\":\"45\",\"description\":\"ชาส้มหอมสดชื่น เปรี้ยวอมหวาน\",\"catetype\":\"ชา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"true\",\"sale\":\"\"}')),
+        '{\"id\": \"7\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Cappuccino.png\", \"name\": \"คาปูชิโน่เย็น\", \"price\": \"50\", \"description\": \"คาปูชิโน่เย็นกับฟองนมนุ่ม\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"8\",\"image\":\"assets/images/menu/menu_01.jpg\",\"name\":\"โซดาเขียวมะนาว\",\"price\":\"40\",\"description\":\"โซดาเขียวซ่า เปรี้ยวอมหวานสดชื่น\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"8\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Caramel Macchiato.png\", \"name\": \"คาราเมลมัคคิอาโต้เย็น\", \"price\": \"60\", \"description\": \"ลาเต้เย็นราดคาราเมลหอมหวาน\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"9\",\"image\":\"assets/images/menu/menu_30.jpg\",\"name\":\"เขียวมะนาวโซดา\",\"price\":\"40\",\"description\":\"มะนาวเขียวโซดา ซ่าเปรี้ยวสดชื่น\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"9\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Coconut Americano.png\", \"name\": \"อเมริกาโน่มะพร้าวเย็น\", \"price\": \"55\", \"description\": \"อเมริกาโน่ผสมน้ำมะพร้าว หอมหวานธรรมชาติ\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"10\",\"image\":\"assets/images/menu/menu_29.jpg\",\"name\":\"มะนาวโซดา\",\"price\":\"40\",\"description\":\"มะนาวคั้นสดโซดา ซ่าชื่นใจ\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"10\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Coconut Latte.png\", \"name\": \"ลาเต้มะพร้าวเย็น\", \"price\": \"60\", \"description\": \"ลาเต้ผสมน้ำมะพร้าว หอมมันละมุน\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"11\",\"image\":\"assets/images/menu/menu_15.jpg\",\"name\":\"น้ำผึ้งมะนาวโซดา\",\"price\":\"45\",\"description\":\"น้ำผึ้งมะนาวโซดา เปรี้ยวหวานกำลังดี\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"11\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Espresso.png\", \"name\": \"เอสเพรสโซเย็น\", \"price\": \"45\", \"description\": \"เอสเพรสโซช็อตเข้มแบบเย็น\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"12\",\"image\":\"assets/images/menu/menu_04.jpg\",\"name\":\"โคล่าโซดา\",\"price\":\"35\",\"description\":\"โคล่าซ่าเย็น สดชื่นทันใจ\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"12\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Latte.png\", \"name\": \"ลาเต้เย็น\", \"price\": \"50\", \"description\": \"เอสเพรสโซกับนมสตีมนุ่มละมุน เย็นชื่นใจ\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"13\",\"image\":\"assets/images/menu/menu_09.jpg\",\"name\":\"โซดาสตรอว์เบอร์รี\",\"price\":\"45\",\"description\":\"สตรอว์เบอร์รีซ่า หวานอมเปรี้ยว\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"true\",\"sale\":\"\"}')),
+        '{\"id\": \"13\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Mocha.png\", \"name\": \"มอคค่าเย็น\", \"price\": \"55\", \"description\": \"กาแฟช็อกโกแลตเย็น หอมหวานเข้มข้น\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"14\",\"image\":\"assets/images/menu/menu_17.jpg\",\"name\":\"อัญชันโซดา\",\"price\":\"45\",\"description\":\"อัญชันโซดาสีฟ้าสวย ซ่าสดชื่น\",\"catetype\":\"โซดา\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"14\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Orange Americano.png\", \"name\": \"อเมริกาโน่ส้มเย็น\", \"price\": \"55\", \"description\": \"อเมริกาโน่ผสมส้ม เปรี้ยวหอมสดชื่น\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"15\",\"image\":\"assets/images/menu/menu_22.jpg\",\"name\":\"นมสตรอว์เบอร์รี\",\"price\":\"50\",\"description\":\"นมสดผสมสตรอว์เบอร์รี หวานละมุน\",\"catetype\":\"นม\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"true\",\"sale\":\"\"}')),
+        '{\"id\": \"15\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Yuzu Americano.png\", \"name\": \"อเมริกาโน่ยูซุเย็น\", \"price\": \"55\", \"description\": \"อเมริกาโน่ผสมยูซุ หอมเปรี้ยวสดชื่น\", \"catetype\": \"กาแฟ\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"16\",\"image\":\"assets/images/menu/menu_21.jpg\",\"name\":\"โอวัลตินเย็น\",\"price\":\"45\",\"description\":\"โอวัลตินเข้มข้น หอมมันเย็นชื่นใจ\",\"catetype\":\"โกโก้\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"16\", \"image\": \"assets/images/menu cafe/drink/Tea/Assam Milk Tea.png\", \"name\": \"ชานมอัสสัม\", \"price\": \"50\", \"description\": \"ชาอัสสัมเข้มข้นกับนม หอมกลมกล่อม\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"17\",\"image\":\"assets/images/menu/menu_03.jpg\",\"name\":\"อัญชันมะนาว\",\"price\":\"45\",\"description\":\"ดอกอัญชันกับมะนาว สีสวยสดชื่น\",\"catetype\":\"เมนูสมุนไพร\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"17\", \"image\": \"assets/images/menu cafe/drink/Tea/Camellia Milk Tea.png\", \"name\": \"ชานมคามิเลีย\", \"price\": \"50\", \"description\": \"ชานมหอมละมุน รสนุ่มกลมกล่อม\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"18\",\"image\":\"assets/images/menu/menu_24.jpg\",\"name\":\"ชาตะไคร้เย็น\",\"price\":\"40\",\"description\":\"ตะไคร้หอมเย็น สมุนไพรชื่นใจ\",\"catetype\":\"เมนูสมุนไพร\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}')),
+        '{\"id\": \"18\", \"image\": \"assets/images/menu cafe/drink/Tea/Green Tea Coconut.png\", \"name\": \"ชาเขียวมะพร้าว\", \"price\": \"55\", \"description\": \"ชาเขียวผสมน้ำมะพร้าว หอมสดชื่น\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"19\",\"image\":\"assets/images/menu/menu_27.jpg\",\"name\":\"ชาเก๊กฮวยเย็น\",\"price\":\"40\",\"description\":\"เก๊กฮวยหอมหวาน ดับร้อนสดชื่น\",\"catetype\":\"เมนูสมุนไพร\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"\"}'))
+        '{\"id\": \"19\", \"image\": \"assets/images/menu cafe/drink/Tea/Green Tea Latte.png\", \"name\": \"ชาเขียวลาเต้\", \"price\": \"55\", \"description\": \"ชาเขียวกับนมสด หอมมันละมุน\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"20\", \"image\": \"assets/images/menu cafe/drink/Tea/Green Tea.png\", \"name\": \"ชาเขียว\", \"price\": \"45\", \"description\": \"ชาเขียวแท้ หอมสดชื่น\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"21\", \"image\": \"assets/images/menu cafe/drink/Tea/Iced Black Tea.png\", \"name\": \"ชาดำเย็น\", \"price\": \"40\", \"description\": \"ชาดำเย็นหอมกรุ่น สดชื่น\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"22\", \"image\": \"assets/images/menu cafe/drink/Tea/Iced Honey Lemon Tea.png\", \"name\": \"ชามะนาวน้ำผึ้งเย็น\", \"price\": \"45\", \"description\": \"ชามะนาวผสมน้ำผึ้ง เปรี้ยวหวานชื่นใจ\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"23\", \"image\": \"assets/images/menu cafe/drink/Tea/Iced Lemon Tea.png\", \"name\": \"ชามะนาวเย็น\", \"price\": \"45\", \"description\": \"ชามะนาวเย็น เปรี้ยวสดชื่น\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"24\", \"image\": \"assets/images/menu cafe/drink/Tea/Jasmine Milk Tea.png\", \"name\": \"ชานมมะลิ\", \"price\": \"50\", \"description\": \"ชานมกลิ่นมะลิ หอมละมุน\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"25\", \"image\": \"assets/images/menu cafe/drink/Tea/Osmanthus Milk Tea.png\", \"name\": \"ชานมหอมหมื่นลี้\", \"price\": \"55\", \"description\": \"ชานมกลิ่นดอกหอมหมื่นลี้ หอมหวานละมุน\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"26\", \"image\": \"assets/images/menu cafe/drink/Tea/Pure Matcha Coconut.png\", \"name\": \"มัทฉะมะพร้าว\", \"price\": \"60\", \"description\": \"มัทฉะแท้ผสมน้ำมะพร้าว หอมเข้มสดชื่น\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"27\", \"image\": \"assets/images/menu cafe/drink/Tea/Pure Matcha.png\", \"name\": \"มัทฉะแท้\", \"price\": \"55\", \"description\": \"มัทฉะญี่ปุ่นแท้ เข้มข้นกลมกล่อม\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"28\", \"image\": \"assets/images/menu cafe/drink/Tea/Thai Tea Coconut.png\", \"name\": \"ชาไทยมะพร้าว\", \"price\": \"55\", \"description\": \"ชาไทยผสมน้ำมะพร้าว หอมหวานมัน\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"29\", \"image\": \"assets/images/menu cafe/drink/Tea/Thai Tea.png\", \"name\": \"ชาไทย\", \"price\": \"45\", \"description\": \"ชาไทยสูตรเข้มข้น หอมหวานมันกลมกล่อม\", \"catetype\": \"ชา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"30\", \"image\": \"assets/images/menu cafe/drink/Milk/Butterfly Pea Latte.png\", \"name\": \"อัญชันลาเต้\", \"price\": \"50\", \"description\": \"อัญชันกับนมสด สีสวยหอมมัน\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"31\", \"image\": \"assets/images/menu cafe/drink/Milk/Caramel Milk.png\", \"name\": \"นมคาราเมล\", \"price\": \"50\", \"description\": \"นมสดผสมคาราเมล หอมหวานละมุน\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"32\", \"image\": \"assets/images/menu cafe/drink/Milk/Coconut Milk.png\", \"name\": \"นมมะพร้าว\", \"price\": \"50\", \"description\": \"นมสดผสมมะพร้าว หอมมันธรรมชาติ\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"33\", \"image\": \"assets/images/menu cafe/drink/Milk/Iced Cocoa.png\", \"name\": \"โกโก้เย็น\", \"price\": \"50\", \"description\": \"โกโก้เข้มข้นเย็น หอมหวานชื่นใจ\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"34\", \"image\": \"assets/images/menu cafe/drink/Milk/Mint Dark Cocoa.png\", \"name\": \"โกโก้เข้มมินต์\", \"price\": \"55\", \"description\": \"โกโก้เข้มผสมมินต์ หอมเย็นสดชื่น\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"35\", \"image\": \"assets/images/menu cafe/drink/Milk/Pink Milk.png\", \"name\": \"นมชมพู\", \"price\": \"45\", \"description\": \"นมเย็นสีชมพู หวานละมุนน่ารัก\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"36\", \"image\": \"assets/images/menu cafe/drink/Milk/Strawberry Milk.png\", \"name\": \"นมสตรอว์เบอร์รี\", \"price\": \"50\", \"description\": \"นมสดผสมสตรอว์เบอร์รี หวานละมุน\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"37\", \"image\": \"assets/images/menu cafe/drink/Milk/Sweet Potato Milk.png\", \"name\": \"นมมันม่วง\", \"price\": \"55\", \"description\": \"นมสดผสมมันม่วง หอมหวานเนียนนุ่ม\", \"catetype\": \"นม\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"38\", \"image\": \"assets/images/menu cafe/drink/Soda/Blue Hawaii Soda.png\", \"name\": \"โซดาบลูฮาวาย\", \"price\": \"50\", \"description\": \"โซดาสีฟ้าสดใส ซ่าสดชื่น\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"39\", \"image\": \"assets/images/menu cafe/drink/Soda/Butterfly Pea Lemon Soda.png\", \"name\": \"โซดาอัญชันมะนาว\", \"price\": \"45\", \"description\": \"อัญชันมะนาวโซดา สีสวยซ่าสดชื่น\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"40\", \"image\": \"assets/images/menu cafe/drink/Soda/Honey Lemon Soda.png\", \"name\": \"โซดาน้ำผึ้งมะนาว\", \"price\": \"45\", \"description\": \"น้ำผึ้งมะนาวโซดา เปรี้ยวหวานกำลังดี\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"41\", \"image\": \"assets/images/menu cafe/drink/Soda/Lychee Soda.png\", \"name\": \"โซดาลิ้นจี่\", \"price\": \"50\", \"description\": \"ลิ้นจี่โซดา หอมหวานซ่าสดชื่น\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"42\", \"image\": \"assets/images/menu cafe/drink/Soda/Pineapple Soda.png\", \"name\": \"โซดาสับปะรด\", \"price\": \"50\", \"description\": \"สับปะรดโซดา เปรี้ยวหวานซ่า\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"43\", \"image\": \"assets/images/menu cafe/drink/Soda/Plum Soda.png\", \"name\": \"โซดาบ๊วย\", \"price\": \"45\", \"description\": \"บ๊วยโซดา เปรี้ยวอมหวานชื่นใจ\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"44\", \"image\": \"assets/images/menu cafe/drink/Soda/Pure Matcha Lemon Soda.png\", \"name\": \"โซดามัทฉะมะนาว\", \"price\": \"55\", \"description\": \"มัทฉะมะนาวโซดา เข้มข้นสดชื่น\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"45\", \"image\": \"assets/images/menu cafe/drink/Soda/Red Lime Soda.png\", \"name\": \"โซดามะนาวแดง\", \"price\": \"45\", \"description\": \"มะนาวแดงโซดา ซ่าเปรี้ยวสดชื่น\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"46\", \"image\": \"assets/images/menu cafe/drink/Soda/Rose Soda.png\", \"name\": \"โซดากุหลาบ\", \"price\": \"50\", \"description\": \"กลิ่นกุหลาบโซดา หอมหวานละมุน\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"47\", \"image\": \"assets/images/menu cafe/drink/Soda/Strawberry Soda.png\", \"name\": \"โซดาสตรอว์เบอร์รี\", \"price\": \"50\", \"description\": \"สตรอว์เบอร์รีซ่า หวานอมเปรี้ยว\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"48\", \"image\": \"assets/images/menu cafe/drink/Soda/apple soda.png\", \"name\": \"โซดาแอปเปิล\", \"price\": \"50\", \"description\": \"แอปเปิลโซดา หอมหวานซ่าสดชื่น\", \"catetype\": \"โซดา\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"49\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Blueberry Cream Cheese Croffle.png\", \"name\": \"ครอฟเฟิลบลูเบอร์รีครีมชีส\", \"price\": \"65\", \"description\": \"ครอฟเฟิลกรอบนุ่มกับบลูเบอร์รีครีมชีส\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"50\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Blueberry Croffle.png\", \"name\": \"ครอฟเฟิลบลูเบอร์รี\", \"price\": \"60\", \"description\": \"ครอฟเฟิลกรอบนุ่มราดบลูเบอร์รี\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"51\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Brownie.png\", \"name\": \"บราวนี่\", \"price\": \"45\", \"description\": \"บราวนี่ช็อกโกแลตเข้มข้น หนึบหนับ\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"52\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Egg Trat.png\", \"name\": \"ทาร์ตไข่\", \"price\": \"40\", \"description\": \"ทาร์ตไข่หอมหวาน เนื้อนุ่มละมุน\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"53\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Mini Donuts.png\", \"name\": \"มินิโดนัท\", \"price\": \"45\", \"description\": \"โดนัทชิ้นเล็กนุ่มหวาน ทานเพลิน\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"54\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Mixed Fruit Whipped Cream Croffle.png\", \"name\": \"ครอฟเฟิลผลไม้รวมวิปครีม\", \"price\": \"65\", \"description\": \"ครอฟเฟิลผลไม้รวมกับวิปครีมหอมหวาน\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"55\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Muffin.png\", \"name\": \"มัฟฟิน\", \"price\": \"45\", \"description\": \"มัฟฟินเนื้อนุ่ม หอมหวานกำลังดี\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"56\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Oreo Whipped Cream Croffle.png\", \"name\": \"ครอฟเฟิลโอริโอ้วิปครีม\", \"price\": \"60\", \"description\": \"ครอฟเฟิลกับโอริโอ้และวิปครีม\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"57\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Strawberry Banana Whipped Cream Croffle.png\", \"name\": \"ครอฟเฟิลสตรอว์เบอร์รีกล้วยวิปครีม\", \"price\": \"65\", \"description\": \"ครอฟเฟิลสตรอว์เบอร์รีกล้วยกับวิปครีม\", \"catetype\": \"เบเกอรี่\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"true\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"58\", \"image\": \"assets/images/menu cafe/dessert/Thai Desserts/Coconut Jelly.png\", \"name\": \"วุ้นกะทิ\", \"price\": \"35\", \"description\": \"วุ้นกะทิหอมมัน เนื้อนุ่มเย็นชื่นใจ\", \"catetype\": \"ขนมไทย\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"59\", \"image\": \"assets/images/menu cafe/dessert/Thai Desserts/Khanom Chan.png\", \"name\": \"ขนมชั้น\", \"price\": \"35\", \"description\": \"ขนมชั้นหอมหวาน เนื้อเหนียวนุ่ม\", \"catetype\": \"ขนมไทย\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"60\", \"image\": \"assets/images/menu cafe/dessert/Thai Desserts/Khanom Piak Pun.png\", \"name\": \"ขนมเปียกปูน\", \"price\": \"35\", \"description\": \"ขนมเปียกปูนหอมกะทิ หวานละมุน\", \"catetype\": \"ขนมไทย\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"\"}'))
   ];
   List<CategformodelStruct> get coffee => _coffee;
   set coffee(List<CategformodelStruct> value) {
@@ -254,9 +336,13 @@ class FFAppState extends ChangeNotifier {
 
   List<CategformodelStruct> _productnew = [
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"0\",\"image\":\"https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/menuorder-jw124a/assets/vzc9ty3ik6w6/S__54239307.jpg\",\"name\":\"\",\"price\":\"\",\"catetype\":\"new\",\"isfav\":\"false\"}')),
+        '{\"id\": \"0\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Yuzu Americano.png\", \"name\": \"อเมริกาโน่ยูซุเย็น\", \"price\": \"55\", \"catetype\": \"new\", \"isfav\": \"false\", \"sale\": \"\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"1\",\"image\":\"https://storage.googleapis.com/flutterflow-io-6f20.appspot.com/projects/menuorder-jw124a/assets/7x2s8te6bh9l/S__53952597.jpg\",\"name\":\"\",\"price\":\"\",\"catetype\":\"new\",\"isfav\":\"false\"}'))
+        '{\"id\": \"1\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Blueberry Cream Cheese Croffle.png\", \"name\": \"ครอฟเฟิลบลูเบอร์รีครีมชีส\", \"price\": \"65\", \"catetype\": \"new\", \"isfav\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"2\", \"image\": \"assets/images/menu cafe/drink/Soda/Rose Soda.png\", \"name\": \"โซดากุหลาบ\", \"price\": \"50\", \"catetype\": \"new\", \"isfav\": \"false\", \"sale\": \"\"}')),
+    CategformodelStruct.fromSerializableMap(jsonDecode(
+        '{\"id\": \"3\", \"image\": \"assets/images/menu cafe/drink/Milk/Sweet Potato Milk.png\", \"name\": \"นมมันม่วง\", \"price\": \"55\", \"catetype\": \"new\", \"isfav\": \"false\", \"sale\": \"\"}'))
   ];
   List<CategformodelStruct> get productnew => _productnew;
   set productnew(List<CategformodelStruct> value) {
@@ -288,15 +374,15 @@ class FFAppState extends ChangeNotifier {
 
   List<CategformodelStruct> _productsale = [
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"0\",\"image\":\"assets/images/menu/menu_06.jpg\",\"name\":\"ชาไทยเย็น\",\"price\":\"45\",\"description\":\"ชาไทยหอมมัน ลดพิเศษวันนี้\",\"catetype\":\"sale\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"60\"}')),
+        '{\"id\": \"0\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Latte.png\", \"name\": \"ลาเต้เย็น\", \"price\": \"45\", \"description\": \"ลาเต้เย็นนุ่มละมุน ราคาพิเศษ\", \"catetype\": \"sale\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"50\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"1\",\"image\":\"assets/images/menu/menu_02.jpg\",\"name\":\"กาแฟลาเต้เย็น\",\"price\":\"45\",\"description\":\"ลาเต้เย็นนุ่มละมุน ราคาพิเศษ\",\"catetype\":\"sale\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"55\"}')),
+        '{\"id\": \"1\", \"image\": \"assets/images/menu cafe/drink/Tea/Thai Tea.png\", \"name\": \"ชาไทย\", \"price\": \"39\", \"description\": \"ชาไทยหอมมัน ลดพิเศษวันนี้\", \"catetype\": \"sale\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"45\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"2\",\"image\":\"assets/images/menu/menu_14.jpg\",\"name\":\"ชาเขียวมัทฉะ\",\"price\":\"50\",\"description\":\"มัทฉะเข้มข้น ลดวันนี้\",\"catetype\":\"sale\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"65\"}')),
+        '{\"id\": \"2\", \"image\": \"assets/images/menu cafe/drink/Tea/Pure Matcha.png\", \"name\": \"มัทฉะแท้\", \"price\": \"49\", \"description\": \"มัทฉะเข้มข้น ลดวันนี้\", \"catetype\": \"sale\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"55\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"3\",\"image\":\"assets/images/menu/menu_09.jpg\",\"name\":\"โซดาสตรอว์เบอร์รี\",\"price\":\"40\",\"description\":\"สตรอว์เบอร์รีซ่า โปรพิเศษ\",\"catetype\":\"sale\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"50\"}')),
+        '{\"id\": \"3\", \"image\": \"assets/images/menu cafe/drink/Coffee/Iced Caramel Macchiato.png\", \"name\": \"คาราเมลมัคคิอาโต้เย็น\", \"price\": \"55\", \"description\": \"คาราเมลมัคคิอาโต้ ราคาพิเศษ\", \"catetype\": \"sale\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"60\"}')),
     CategformodelStruct.fromSerializableMap(jsonDecode(
-        '{\"id\":\"4\",\"image\":\"assets/images/menu/menu_03.jpg\",\"name\":\"อัญชันมะนาว\",\"price\":\"40\",\"description\":\"อัญชันมะนาวสดชื่น ลดราคา\",\"catetype\":\"sale\",\"isfav\":\"false\",\"iscart\":\"false\",\"size\":\"\",\"subtotal\":\"\",\"is_fruit\":\"false\",\"sale\":\"50\"}'))
+        '{\"id\": \"4\", \"image\": \"assets/images/menu cafe/dessert/Bakery/Blueberry Croffle.png\", \"name\": \"ครอฟเฟิลบลูเบอร์รี\", \"price\": \"55\", \"description\": \"ครอฟเฟิลบลูเบอร์รี โปรพิเศษ\", \"catetype\": \"sale\", \"isfav\": \"false\", \"iscart\": \"false\", \"size\": \"\", \"subtotal\": \"\", \"is_fruit\": \"false\", \"sale\": \"65\"}'))
   ];
   List<CategformodelStruct> get productsale => _productsale;
   set productsale(List<CategformodelStruct> value) {

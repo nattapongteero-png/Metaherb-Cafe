@@ -77,7 +77,7 @@ class _ProductnewdetailsPageWidgetState
                                 widget.details!.image,
                                 width: double.infinity,
                                 height: 368.0,
-                                fit: BoxFit.contain,
+                                fit: BoxFit.cover,
                               ),
                             ),
                           ),

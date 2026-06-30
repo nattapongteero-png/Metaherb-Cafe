@@ -5,17 +5,31 @@ import 'package:flutter/material.dart';
 import 'product_component_sale_model.dart';
 export 'product_component_sale_model.dart';
 
+/// รายชื่อสินค้าขายดี (mock — ใช้ทั้งป้าย pill และ filter "ขายดี")
+const kBestSellerNames = <String>{
+  'ลาเต้เย็น',
+  'ชาไทย',
+  'คาราเมลมัคคิอาโต้เย็น',
+  'มัทฉะแท้',
+  'ชาเขียวลาเต้',
+  'นมสตรอว์เบอร์รี',
+};
+
 class ProductComponentSaleWidget extends StatefulWidget {
   const ProductComponentSaleWidget({
     super.key,
     required this.data,
     required this.ontapcontain,
     required this.ontapfav,
+    this.isNew = false,
   });
 
   final CategformodelStruct? data;
   final Future Function()? ontapcontain;
   final Future Function()? ontapfav;
+
+  /// แสดงป้าย "สินค้าใหม่" แทนป้ายขายดี (ใช้ใน section เมนูมาใหม่)
+  final bool isNew;
 
   @override
   State<ProductComponentSaleWidget> createState() =>
@@ -49,6 +63,10 @@ class _ProductComponentSaleWidgetState
 
   @override
   Widget build(BuildContext context) {
+    // สินค้าขายดี (mock — ปรับรายชื่อได้) / สินค้าใหม่ (จาก param)
+    final showNew = widget.isNew;
+    final isBestSeller =
+        !showNew && kBestSellerNames.contains(widget.data?.name);
     return Stack(
       alignment: AlignmentDirectional(1.0, -1.0),
       children: [
@@ -90,7 +108,7 @@ class _ProductComponentSaleWidgetState
                       widget.data!.image,
                       width: double.infinity,
                       height: 136.0,
-                      fit: BoxFit.contain,
+                      fit: BoxFit.cover,
                     ),
                   ),
                 ),
@@ -196,6 +214,90 @@ class _ProductComponentSaleWidgetState
             ),
           ),
         ),
+        if (showNew)
+          Padding(
+            padding: EdgeInsetsDirectional.fromSTEB(0.0, 8.0, 8.0, 0.0),
+            child: Container(
+              padding: EdgeInsetsDirectional.fromSTEB(8.0, 3.0, 8.0, 3.0),
+              decoration: BoxDecoration(
+                color: FlutterFlowTheme.of(context).primary,
+                borderRadius: BorderRadius.circular(100.0),
+                boxShadow: [
+                  BoxShadow(
+                    blurRadius: 4.0,
+                    color: Color(0x33000000),
+                    offset: Offset(0.0, 1.0),
+                  )
+                ],
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(
+                    Icons.auto_awesome_rounded,
+                    color: Colors.white,
+                    size: 13.0,
+                  ),
+                  SizedBox(width: 3.0),
+                  Text(
+                    'สินค้าใหม่',
+                    style: FlutterFlowTheme.of(context).labelSmall.override(
+                          fontFamily:
+                              FlutterFlowTheme.of(context).labelSmallFamily,
+                          color: Colors.white,
+                          fontSize: 10.0,
+                          letterSpacing: 0.0,
+                          fontWeight: FontWeight.w700,
+                          useGoogleFonts:
+                              !FlutterFlowTheme.of(context).labelSmallIsCustom,
+                        ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        if (isBestSeller)
+          Padding(
+            padding: EdgeInsetsDirectional.fromSTEB(0.0, 8.0, 8.0, 0.0),
+            child: Container(
+              padding: EdgeInsetsDirectional.fromSTEB(8.0, 3.0, 8.0, 3.0),
+              decoration: BoxDecoration(
+                color: FlutterFlowTheme.of(context).tertiary,
+                borderRadius: BorderRadius.circular(100.0),
+                boxShadow: [
+                  BoxShadow(
+                    blurRadius: 4.0,
+                    color: Color(0x33000000),
+                    offset: Offset(0.0, 1.0),
+                  )
+                ],
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(
+                    Icons.local_fire_department_rounded,
+                    color: Colors.white,
+                    size: 13.0,
+                  ),
+                  SizedBox(width: 3.0),
+                  Text(
+                    'ขายดี',
+                    style: FlutterFlowTheme.of(context).labelSmall.override(
+                          fontFamily:
+                              FlutterFlowTheme.of(context).labelSmallFamily,
+                          color: Colors.white,
+                          fontSize: 10.0,
+                          letterSpacing: 0.0,
+                          fontWeight: FontWeight.w700,
+                          useGoogleFonts:
+                              !FlutterFlowTheme.of(context).labelSmallIsCustom,
+                        ),
+                  ),
+                ],
+              ),
+            ),
+          ),
       ],
     );
   }
